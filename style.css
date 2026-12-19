@@ -16,6 +16,7 @@ body {
     font-family:  sans-serif;
     display: flex;
     min-height: 100vh;
+    background-color: rgb(247, 247, 247);
 }
 
 .left-side, .right-side{
@@ -28,6 +29,7 @@ body {
 
 .right-side {
     flex: 1;
+    flex-direction: column;
 }
 
 .image-container {
@@ -81,6 +83,20 @@ body {
     margin-bottom: 30px;
 }
 
+label {
+    display: block;
+}
+
 .form-container {
+    flex-direction: column;
+    padding: 40px;
+}
+
+
+.name-container {
+    display: flex
+}
+
+.email-phone-container {
     display: flex;
 }
