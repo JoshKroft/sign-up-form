@@ -94,11 +94,20 @@ label {
     box-shadow: 0.3em 0.3em 1em rgba(0, 0, 0, 0.5)
 }
 
+input {
+    font-size: 1.2rem;
+}
 
 .name-container {
-    display: flex
+    display: flex;
+    margin-top: 30px;
+    gap: 100px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
 }
 
 .email-phone-container {
     display: flex;
+    gap: 100px;
+    font-size: 1.2rem;
 }
