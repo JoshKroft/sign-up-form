@@ -23,7 +23,7 @@ body {
 .image-container {
     display: flex;
     flex-direction: column;
-    width: 40%;
+    width: 33.5%;
     height: 100vh;
     background-image: url('background/cat-background.avif');
     background-size: cover;
@@ -33,11 +33,20 @@ body {
 .text-container {
     display: flex;
     justify-content: center;
-    margin-top: 20%;
-    font-size: 3rem;
+    align-items: center;
+    padding: 16px 0;
+    margin-top: 15vh;
+    width: 100%;
+    font-size: 4rem;
     color: white;
     background-color: rgba(0, 0, 0, 0.5);
     font-family: 'Tokyo Matcha'
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    margin-right: 10px;
 }
 
 .footer-text {
@@ -51,8 +60,8 @@ body {
 .heading-container {
     display: flex;
     flex-direction: column;
-    margin-left: 40px;
-    margin-top: 50px;
-    width: 50%;
-    
+    padding: 40px;
+    padding-top: 12vh;
+    font-size: 2.5rem;
+    max-width: 55ch;
 }
