@@ -90,6 +90,8 @@ label {
 .form-container {
     flex-direction: column;
     padding: 40px;
+    background-color: white;
+    box-shadow: 0.3em 0.3em 1em rgba(0, 0, 0, 0.5)
 }
 
 
