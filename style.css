@@ -80,3 +80,7 @@ body {
 .heading-text-one {
     margin-bottom: 30px;
 }
+
+.form-container {
+    display: flex;
+}
