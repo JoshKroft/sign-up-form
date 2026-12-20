@@ -74,6 +74,7 @@ body {
     flex-direction: column;
     font-weight: 550;
     padding: 4.5rem;
+    margin-top: 9rem;
     font-size: 2rem;
 }
 
@@ -108,6 +109,10 @@ input {
 
 input:focus {
     outline-color: blue;
+}
+
+input:user-invalid {
+    outline-color: red;
 }
 
 .name-container {
