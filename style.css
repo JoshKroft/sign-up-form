@@ -90,10 +90,31 @@ label {
 }
 
 .form-container {
-    flex-direction: column;
+    padding: 0;
+}
+
+.form-card {
     padding: 72px;
     background-color: white;
-    box-shadow: 0 0.5em 0.3em -0.3em rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0.5em 0.3em -0.3em rgba(0, 0, 0, 0.5);    
+}
+
+.submit-button {
+    margin-top: 1.5rem;
+    padding: 0 72px;
+}
+
+.submit-button {
+    margin-top: 1.5rem;
+}
+
+.submit-button button {
+    background-color: #596D48;
+    color: white;
+    padding: 12px 32px;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 input {
@@ -134,4 +155,12 @@ input:user-invalid {
     display: flex;
     gap: 50px;
     font-size: 1.2rem;
+}
+
+button {
+    background-color: #596D48;
+    margin-top: 20px;
+    padding: 50px;
+    color: white;
+    border-radius: 5px;
 }
