@@ -73,14 +73,13 @@ body {
     display: flex;
     flex-direction: column;
     font-weight: 550;
-    padding: 40px;
-    padding-top: 12vh;
-    font-size: 2.5rem;
-    max-width: 55ch;
+    padding: 4.5rem;
+    font-size: 2rem;
 }
 
 .heading-text-one {
     margin-bottom: 30px;
+    max-width: 55ch;
 }
 
 label {
@@ -91,7 +90,7 @@ label {
 
 .form-container {
     flex-direction: column;
-    padding: 40px;
+    padding: 72px;
     background-color: white;
     box-shadow: 0 0.5em 0.3em -0.3em rgba(0, 0, 0, 0.5);
 }
@@ -101,29 +100,33 @@ input {
     width: 300px;
     height: 40px;
     padding: 10px;
-    border: 2px solid grey; 
+    border: 2px solid #E5E7EB; 
     border-radius: 6px;
     font-size: 1rem;
     font-weight: 525;
 }
 
+input:focus {
+    outline-color: blue;
+}
+
 .name-container {
     display: flex;
     margin-top: 30px;
-    gap: 100px;
+    gap: 50px;
     margin-bottom: 20px;
     font-size: 1.2rem;
 }
 
 .email-phone-container {
     display: flex;
-    gap: 100px;
+    gap: 50px;
     font-size: 1.2rem;
     margin-bottom: 20px
 }
 
 .password-container {
     display: flex;
-    gap: 100px;
+    gap: 50px;
     font-size: 1.2rem;
 }
